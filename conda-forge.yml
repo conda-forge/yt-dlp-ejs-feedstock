@@ -7,4 +7,4 @@ conda_build:
 conda_forge_output_validation: true
 conda_install_tool: pixi
 bot:
-  inspection: hint-all 
+  inspection: hint
